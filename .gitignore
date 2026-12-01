@@ -24,3 +24,6 @@ android/captain-data/
 Thumbs.db
 .vscode/
 .idea/
+
+# TypeScript cache
+tsconfig.tsbuildinfo
